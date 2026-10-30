@@ -13,7 +13,7 @@ on:
 env:
   CMEEL_LOG_LEVEL: DEBUG
   DEPS: pin[build] scipy example-robot-data
-  PROJECT: example-robot-data
+  PROJECT: example-robot-data-loaders
 
 jobs:
   wheel:
