@@ -78,6 +78,7 @@ jobs:
         run: |
           python -m pip install -U pip
           python -m pip install build cmeel[build] $DEPS
+      - run: rm -rf robots
       - name: build sdist
         run: python -m build -nso dist .
       - uses: actions/upload-artifact@v7
